@@ -1,0 +1,72 @@
+.page-section {
+            display: none;
+        }
+
+        .page-section.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        :root {
+            --hr-primary: #2563eb;
+            --hr-primary-dark: #1d4ed8;
+            --hr-ink: #0f172a;
+            --hr-muted: #64748b;
+        }
+
+        html { scroll-behavior: smooth; }
+        body { background: #f8fafc; color: var(--hr-ink); }
+        button, a, input, select, textarea { transition: all .2s ease; }
+        .nav-link { text-decoration: none; }
+        header { box-shadow: 0 8px 30px rgba(15, 23, 42, .06); }
+        .page-section.active { min-height: 55vh; }
+        .page-section img { max-width: 100%; }
+        .page-section button:focus-visible, a:focus-visible,
+        input:focus-visible, select:focus-visible, textarea:focus-visible {
+            outline: 3px solid rgba(37, 99, 235, .25);
+            outline-offset: 2px;
+        }
+        .auth-modal .modal-content {
+            border: 0;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            box-shadow: 0 25px 80px rgba(15, 23, 42, .22);
+        }
+        .auth-brand-panel {
+            background: linear-gradient(145deg, #0f172a 0%, #1e40af 100%);
+            color: #fff;
+        }
+        .auth-brand-icon {
+            width: 3.25rem; height: 3.25rem;
+            display: inline-flex; align-items: center; justify-content: center;
+            border-radius: 1rem; background: rgba(255,255,255,.14);
+            font-size: 1.35rem;
+        }
+        .auth-form .form-control {
+            min-height: 48px; border-radius: .8rem; border-color: #e2e8f0;
+            padding: .7rem .9rem;
+        }
+        .auth-form .form-control:focus {
+            border-color: #60a5fa;
+            box-shadow: 0 0 0 .22rem rgba(37,99,235,.12);
+        }
+        .auth-submit { min-height: 48px; border-radius: .8rem; font-weight: 700; }
+        .auth-switch { color: var(--hr-primary); font-weight: 700; text-decoration: none; }
+        .auth-switch:hover { color: var(--hr-primary-dark); text-decoration: underline; }
+        .modal-backdrop { --bs-backdrop-opacity: .62; }
+        @media (max-width: 767.98px) {
+            .auth-brand-panel { display: none; }
+            header .btn { white-space: nowrap; }
+        }
